@@ -2,6 +2,7 @@
 
 import { HoverProvider } from "@/components/hover-context"
 import { NetworkGraph, type GraphNode } from "@/components/neurodivergence-network"
+import { TransdiagnosticRoadMap } from "@/components/tools/transdiagnostic-road-map"
 import { MechanismMatrix } from "@/components/mechanism-matrix"
 import { TwoLevelFoundations } from "@/components/two-level-foundations"
 import { AdhdChecklist } from "@/components/assessments/adhd-checklist"
@@ -179,6 +180,15 @@ const TOOLS: FeatureCard[] = [
     modalTitle: "Mechanism Matrix",
     modalSubtitle: "Which cognitive mechanisms are present across each condition. Hover to highlight, click to select.",
     content: <MechanismMatrix />,
+  },
+  {
+    kind: "modal",
+    title: "Transdiagnostic Road Map",
+    category: "Mechanism tracer",
+    footerLabel: "Open road map",
+    modalTitle: "Transdiagnostic Road Map",
+    modalSubtitle: "Trace a vulnerability through the responses that maintain it, the DSM-5-TR diagnoses it appears in, and the interventions that target it. After Frank & Davidson (2014).",
+    content: <TransdiagnosticRoadMap />,
   },
 ]
 
